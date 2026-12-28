@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0435-non-overlapping-intervals) |
 | [0485-max-consecutive-ones](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0713-subarray-product-less-than-k) |
 | [0746-min-cost-climbing-stairs](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0860-lemonade-change) |
 | [0912-sort-an-array](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0912-sort-an-array) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0704-binary-search) |
+| [0713-subarray-product-less-than-k](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0713-subarray-product-less-than-k) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -270,4 +272,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0075-sort-colors) |
+## Sliding Window
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0713-subarray-product-less-than-k) |
+## Prefix Sum
+|  |
+| ------- |
+| [0713-subarray-product-less-than-k](https://github.com/ayushsharma2440/LeetCode-Questions/tree/master/0713-subarray-product-less-than-k) |
 <!---LeetCode Topics End-->
